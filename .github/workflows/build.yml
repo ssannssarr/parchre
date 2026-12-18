@@ -26,8 +26,8 @@ jobs:
         uses: kopp/build-aur-packages@v1
         with:
           packages:
-              yay-bin
-              eww-git
+              dux-qt-base
+              dux-qt-runtime
 
       # Resolve symlinks (aurci2.db -> aurci2.db.tar.*) so release upload works
       - name: Stage files

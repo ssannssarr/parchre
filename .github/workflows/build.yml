@@ -26,7 +26,6 @@ jobs:
         uses: kopp/build-aur-packages@v1
         with:
           packages:
-              dux-qt-base
               dux-qt-runtime
 
       # Resolve symlinks (aurci2.db -> aurci2.db.tar.*) so release upload works

@@ -26,13 +26,8 @@ jobs:
         uses: kopp/build-aur-packages@v1
         with:
           packages:
-<<<<<<< HEAD
               yay-bin
-          # missing_pacman_dependencies: >
-          #   libusb-compat
-=======
-            spotatui
->>>>>>> ed06c83 (Added spotatui pkg)
+              eww-git
 
       # Resolve symlinks (aurci2.db -> aurci2.db.tar.*) so release upload works
       - name: Stage files
